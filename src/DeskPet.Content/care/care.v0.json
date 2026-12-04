@@ -1,0 +1,48 @@
+[
+  {
+    "id": "feed",
+    "messageKey": "prompt.food",
+    "displayLabel": "Покормить",
+    "hungerDelta": 0.28,
+    "reactionId": "eating",
+    "reactionPool": [
+      { "id": "eating", "weight": 70 },
+      {
+        "id": "eating.two",
+        "weight": 30,
+        "requiresOwnedItemId": "item.bowl.ceramic",
+        "hungerBonus": 0.05
+      }
+    ],
+    "ask": { "axis": "hunger", "maxNeedInclusive": 0.38, "priority": 20, "clickCost": 40 }
+  },
+  {
+    "id": "water",
+    "messageKey": "prompt.water",
+    "displayLabel": "Напоить",
+    "thirstDelta": 0.18,
+    "energyDelta": 0.08,
+    "reactionId": "drinking",
+    "ask": { "axis": "thirst", "maxNeedInclusive": 0.32, "priority": 10, "clickCost": 40 }
+  },
+  {
+    "id": "treat",
+    "messageKey": "prompt.treat",
+    "displayLabel": "Угостить",
+    "moodDelta": 0.12,
+    "reactionId": "happy",
+    "costs": { "coins": 50 },
+    "grantsCareToken": false
+  },
+  {
+    "id": "play.toy",
+    "messageKey": "action.play",
+    "displayLabel": "Поиграть с клубком",
+    "moodDelta": 0.10,
+    "energyDelta": -0.035,
+    "reactionId": "play.toy",
+    "costs": { "coins": 8 },
+    "grantsCareToken": false,
+    "requiresAvailableReaction": true
+  }
+]

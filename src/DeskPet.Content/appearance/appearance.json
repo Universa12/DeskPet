@@ -1,0 +1,156 @@
+{
+  "outlineReferenceHeight": 23,
+  "coats": [
+    {
+      "id": "ginger",
+      "label": "Ginger tabby",
+      "colors": {}
+    },
+    {
+      "id": "blue",
+      "label": "Blue tabby",
+      "colors": {
+        "FF9A2C": "8799B1",
+        "FDD38A": "E0EBF6",
+        "D86310": "506784"
+      }
+    },
+    {
+      "id": "calico",
+      "label": "Calico",
+      "colors": {
+        "FF9A2C": "EED6BF",
+        "D86310": "AB8674",
+        "FDD38A": "FFF0D7"
+      },
+      "patches": [
+        {
+          "x": 21,
+          "y": 12,
+          "radiusX": 6.11,
+          "radiusY": 7.48,
+          "colors": {
+            "FF9A2C": "65555B",
+            "D86310": "4C3D47"
+          }
+        },
+        {
+          "x": 35,
+          "y": 35,
+          "radiusX": 19,
+          "radiusY": 17,
+          "colors": {
+            "FF9A2C": "65555B",
+            "D86310": "4C3D47"
+          }
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "radiusX": 7.58,
+          "radiusY": 7.58,
+          "colors": {
+            "FF9A2C": "D99155",
+            "D86310": "A96039"
+          }
+        },
+        {
+          "x": 3,
+          "y": 32,
+          "radiusX": 14,
+          "radiusY": 10,
+          "colors": {
+            "FF9A2C": "D99155",
+            "D86310": "A96039"
+          }
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "cosmetic.collar.red",
+      "file": "accessories/collar.red.png",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "id": "cosmetic.bow.blue",
+      "file": "accessories/bow.blue.png",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "id": "cosmetic.hat.tiny",
+      "file": "accessories/hat.tiny.png",
+      "x": 0,
+      "y": -2
+    },
+    {
+      "id": "cosmetic.scarf.night",
+      "file": "accessories/scarf.night.png",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "id": "cosmetic.bandana.sun",
+      "file": "accessories/bandana.sun.png",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "id": "cosmetic.glasses.round",
+      "file": "accessories/glasses.round.png",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "id": "cosmetic.bell.gold",
+      "file": "accessories/bell.gold.png",
+      "x": 0,
+      "y": 13
+    },
+    {
+      "id": "cosmetic.hoodie.soft",
+      "file": "accessories/hoodie.soft.png",
+      "x": 0,
+      "y": 12
+    },
+    {
+      "id": "cosmetic.flower.ear",
+      "file": "accessories/flower.ear.png",
+      "x": -5,
+      "y": 1
+    },
+    {
+      "id": "cosmetic.badge.star",
+      "file": "accessories/badge.star.png",
+      "x": 1,
+      "y": 12
+    },
+    {
+      "id": "cosmetic.cap.pixel",
+      "file": "accessories/cap.pixel.png",
+      "x": 0,
+      "y": -1
+    },
+    {
+      "id": "cosmetic.ribbon.dream",
+      "file": "accessories/ribbon.dream.png",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "id": "cosmetic.leaf.crown",
+      "file": "accessories/leaf.crown.png",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "id": "cosmetic.scarf.craft",
+      "file": "accessories/scarf.craft.png",
+      "x": 0,
+      "y": 12
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# .NET build outputs and test reports
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+/artifacts/
+/dist/
+*.trx
+coverage*.xml
+coverage*.json
+*.binlog
+
+# Local IDE and tooling state
+.vs/
+.idea/
+.vscode/
+.cursor/
+*.user
+*.suo
+*.DotSettings.user
+Thumbs.db
+.DS_Store
+
+# Runtime data, logs and local secrets
+[Ll]og/
+[Ll]ogs/
+*.log
+*.log.*
+save.json
+save.json.*
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+*.dmp
+*.bak
+*.tmp
+*.secrets.json
+local.settings.json
+.nuget/packages/

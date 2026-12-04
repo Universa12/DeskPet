@@ -1,0 +1,149 @@
+<Window x:Class="DeskPet.App.Corner.CornerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="DeskPet — Corner"
+        Width="480" Height="560"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Brush.Bg}"
+        ShowInTaskbar="True">
+  <DockPanel Margin="14">
+    <TextBlock DockPanel.Dock="Top"
+               Text="Pet corner"
+               Style="{StaticResource Text.Title}"
+               Margin="0,0,0,6" />
+    <Border DockPanel.Dock="Top" Style="{StaticResource Border.Chip}">
+      <TextBlock x:Name="ResourcesLabel"
+                 Style="{StaticResource Text.Body}"
+                 Text="coins 0 · care 0 · dreams 0" />
+    </Border>
+
+    <TabControl>
+      <TabItem Header="Care">
+        <ListBox x:Name="CareList">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <DockPanel>
+                <Button DockPanel.Dock="Right"
+                        Content="{Binding ActionLabel}"
+                        IsEnabled="{Binding CanAct}"
+                        Tag="{Binding ActionId}"
+                        Style="{StaticResource Button.Compact}"
+                        Click="OnActionClick"
+                        Margin="8,0,0,0"
+                        VerticalAlignment="Center" />
+                <StackPanel>
+                  <TextBlock Text="{Binding Title}" Style="{StaticResource Text.ItemTitle}" />
+                  <TextBlock Text="{Binding Meta}"
+                             Style="{StaticResource Text.Muted}"
+                             Margin="0,4,0,0" />
+                </StackPanel>
+              </DockPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+      </TabItem>
+      <TabItem Header="Shop">
+        <ListBox x:Name="ShopList">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <DockPanel>
+                <Button DockPanel.Dock="Right"
+                        Content="{Binding ActionLabel}"
+                        IsEnabled="{Binding CanAct}"
+                        Tag="{Binding ActionId}"
+                        Style="{StaticResource Button.Compact}"
+                        Click="OnActionClick"
+                        Margin="8,0,0,0"
+                        VerticalAlignment="Center" />
+                <StackPanel>
+                  <TextBlock Text="{Binding Title}" Style="{StaticResource Text.ItemTitle}" />
+                  <TextBlock Text="{Binding Body}"
+                             Style="{StaticResource Text.Caption}"
+                             Foreground="{StaticResource Brush.Body}"
+                             Margin="0,4,0,0" />
+                  <TextBlock Text="{Binding Meta}"
+                             Style="{StaticResource Text.Muted}"
+                             Margin="0,4,0,0" />
+                </StackPanel>
+              </DockPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+      </TabItem>
+      <TabItem Header="Craft">
+        <ListBox x:Name="CraftList">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <DockPanel>
+                <Button DockPanel.Dock="Right"
+                        Content="{Binding ActionLabel}"
+                        IsEnabled="{Binding CanAct}"
+                        Tag="{Binding ActionId}"
+                        Style="{StaticResource Button.Compact}"
+                        Click="OnActionClick"
+                        Margin="8,0,0,0"
+                        VerticalAlignment="Center" />
+                <StackPanel>
+                  <TextBlock Text="{Binding Title}" Style="{StaticResource Text.ItemTitle}" />
+                  <TextBlock Text="{Binding Body}"
+                             Style="{StaticResource Text.Caption}"
+                             Foreground="{StaticResource Brush.Body}"
+                             Margin="0,4,0,0" />
+                  <TextBlock Text="{Binding Meta}"
+                             Style="{StaticResource Text.Muted}"
+                             Margin="0,4,0,0" />
+                </StackPanel>
+              </DockPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+      </TabItem>
+      <TabItem Header="Cosmetics">
+        <ListBox x:Name="CosmeticsList">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <DockPanel>
+                <Button DockPanel.Dock="Right"
+                        Content="{Binding ActionLabel}"
+                        IsEnabled="{Binding CanAct}"
+                        Tag="{Binding ActionId}"
+                        Style="{StaticResource Button.Compact}"
+                        Click="OnActionClick"
+                        Margin="8,0,0,0"
+                        VerticalAlignment="Center" />
+                <StackPanel>
+                  <TextBlock Text="{Binding Title}" Style="{StaticResource Text.ItemTitle}" />
+                  <TextBlock Text="{Binding Meta}"
+                             Style="{StaticResource Text.Muted}"
+                             Margin="0,4,0,0" />
+                </StackPanel>
+              </DockPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+      </TabItem>
+      <TabItem Header="Collection">
+        <DockPanel>
+          <TextBlock x:Name="CollectionSummary"
+                     DockPanel.Dock="Top"
+                     Style="{StaticResource Text.Body}"
+                     Margin="0,0,0,8"
+                     Text="…" />
+          <ListBox x:Name="CollectionList">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <StackPanel>
+                  <TextBlock Text="{Binding KindLabel}" Style="{StaticResource Text.Muted}" />
+                  <TextBlock Text="{Binding Title}" Style="{StaticResource Text.ItemTitle}" />
+                  <TextBlock Text="{Binding Meta}"
+                             Style="{StaticResource Text.Muted}"
+                             Margin="0,4,0,0" />
+                </StackPanel>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </DockPanel>
+      </TabItem>
+    </TabControl>
+  </DockPanel>
+</Window>

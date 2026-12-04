@@ -1,0 +1,74 @@
+[
+  {
+    "id": "item.bowl.wood",
+    "displayName": "Wooden bowl",
+    "description": "Slows hunger a little.",
+    "costs": { "coins": 50 },
+    "grantsCosmeticId": null,
+    "grantsBlueprintId": "bp.bowl.upgrade",
+    "replacesOwnedIds": [],
+    "hungerDecayScale": 0.92,
+    "moodDecayScale": 1.0,
+    "moodOnBuy": 0.04
+  },
+  {
+    "id": "item.bowl.ceramic",
+    "displayName": "Ceramic bowl",
+    "description": "Better meals, calmer tummy. Sometimes a fish dinner (+satiety, special eat anim).",
+    "costs": { "coins": 150 },
+    "grantsCosmeticId": null,
+    "grantsBlueprintId": null,
+    "replacesOwnedIds": ["item.bowl.wood"],
+    "hungerDecayScale": 0.82,
+    "moodDecayScale": 0.95,
+    "moodOnBuy": 0.06
+  },
+  {
+    "id": "item.toy.ball",
+    "displayName": "Pixel ball",
+    "description": "Keeps boredom away.",
+    "costs": { "coins": 60, "care": 2 },
+    "grantsCosmeticId": null,
+    "grantsBlueprintId": null,
+    "replacesOwnedIds": [],
+    "hungerDecayScale": 1.0,
+    "moodDecayScale": 0.88,
+    "moodOnBuy": 0.08
+  },
+  {
+    "id": "item.toy.mouse",
+    "displayName": "Squeaky mouse",
+    "description": "A tiny friend for play.",
+    "costs": { "coins": 100 },
+    "grantsCosmeticId": "cosmetic.cap.pixel",
+    "grantsBlueprintId": "bp.toy.fancy",
+    "replacesOwnedIds": [],
+    "hungerDecayScale": 1.0,
+    "moodDecayScale": 0.9,
+    "moodOnBuy": 0.05
+  },
+  {
+    "id": "item.pillow.soft",
+    "displayName": "Soft pillow",
+    "description": "Dreams linger longer.",
+    "costs": { "coins": 30, "dreams": 4 },
+    "grantsCosmeticId": "cosmetic.ribbon.dream",
+    "grantsBlueprintId": null,
+    "replacesOwnedIds": [],
+    "hungerDecayScale": 1.0,
+    "moodDecayScale": 0.85,
+    "moodOnBuy": 0.05
+  },
+  {
+    "id": "item.plant.desk",
+    "displayName": "Desk plant",
+    "description": "A quiet green corner.",
+    "costs": { "coins": 120, "care": 1 },
+    "grantsCosmeticId": "cosmetic.leaf.crown",
+    "grantsBlueprintId": "bp.dream.catcher",
+    "replacesOwnedIds": [],
+    "hungerDecayScale": 0.96,
+    "moodDecayScale": 0.92,
+    "moodOnBuy": 0.04
+  }
+]

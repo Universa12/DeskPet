@@ -1,0 +1,42 @@
+<Window x:Class="DeskPet.App.Onboarding.OnboardingWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Welcome to DeskPet"
+        Width="420" Height="400"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Brush.Bg}"
+        ShowInTaskbar="True"
+        ResizeMode="NoResize"
+        Topmost="True">
+  <DockPanel Margin="16">
+    <Button DockPanel.Dock="Bottom"
+            Content="Got it"
+            Style="{StaticResource Button.Primary}"
+            Padding="18,8"
+            HorizontalAlignment="Right"
+            Click="OnGotItClick"
+            Margin="0,16,0,0" />
+
+    <StackPanel>
+      <TextBlock Text="DeskPet" Style="{StaticResource Text.Hero}" />
+      <TextBlock Text="A quiet companion for your desk."
+                 Style="{StaticResource Text.Subtle}"
+                 Margin="0,0,0,14" />
+
+      <TextBlock Text="• Tray icon: show / hide / album / corner"
+                 Style="{StaticResource Text.Body}"
+                 Margin="0,0,0,8" />
+      <TextBlock Text="• Ctrl+Shift+P toggles the pet by default (change it in Settings)"
+                 Style="{StaticResource Text.Body}"
+                 Margin="0,0,0,8" />
+      <TextBlock Text="• Secrets: type carefully — discoveries appear in Album"
+                 Style="{StaticResource Text.Body}"
+                 Margin="0,0,0,8" />
+      <TextBlock Text="• Privacy: key counts stay local; secret ring never hits disk"
+                 Style="{StaticResource Text.Body}"
+                 Margin="0,0,0,8" />
+      <TextBlock Text="• Fullscreen games → auto quiet (Settings)"
+                 Style="{StaticResource Text.Body}" />
+    </StackPanel>
+  </DockPanel>
+</Window>

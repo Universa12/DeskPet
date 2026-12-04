@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dream.short-nap",
+    "title": "Short Nap",
+    "body": "Half an hour of dark. It dreamed of a cursor blinking, then forgot why.",
+    "minSleepHours": 0.5
+  },
+  {
+    "id": "dream.desk-rain",
+    "title": "Desk Rain",
+    "body": "Keys fell like soft rain on wood. Somewhere, a window stayed open all night.",
+    "minSleepHours": 2
+  },
+  {
+    "id": "dream.long-corridor",
+    "title": "Long Corridor",
+    "body": "It walked a hallway of sleeping monitors. Each screen held a different you.",
+    "minSleepHours": 4
+  },
+  {
+    "id": "dream.deep-archive",
+    "title": "Deep Archive",
+    "body": "Under the floorboards of the OS, old saves whispered names it almost knew.",
+    "minSleepHours": 6
+  },
+  {
+    "id": "dream.sunrise-buffer",
+    "title": "Sunrise Buffer",
+    "body": "After a long night, morning arrived as a warm cache flush — gentle, complete.",
+    "minSleepHours": 8
+  },
+  {
+    "id": "dream.pixel-moon",
+    "title": "Pixel Moon",
+    "body": "A square moon hung over the taskbar. The pet howled in 8-bit.",
+    "minSleepHours": 3
+  }
+]

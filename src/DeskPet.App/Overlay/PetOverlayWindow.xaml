@@ -1,0 +1,45 @@
+<Window x:Class="DeskPet.App.Overlay.PetOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:DeskPet.App.Overlay"
+        Title="DeskPet"
+        Width="96" Height="128"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        ShowActivated="False"
+        Focusable="False">
+  <Grid>
+    <Border x:Name="ToastBubble"
+            Style="{StaticResource Bubble}"
+            VerticalAlignment="Top"
+            HorizontalAlignment="Center"
+            Margin="0,0,0,2"
+            Visibility="Collapsed"
+            IsHitTestVisible="False">
+      <local:MarqueeBubbleText x:Name="ToastMarquee" />
+    </Border>
+    <Border x:Name="PromptBubble"
+            Style="{StaticResource Bubble}"
+            VerticalAlignment="Top"
+            HorizontalAlignment="Center"
+            Margin="0,22,0,0"
+            Visibility="Collapsed"
+            IsHitTestVisible="False">
+      <StackPanel Orientation="Horizontal">
+        <local:MarqueeBubbleText x:Name="PromptMarquee" />
+        <TextBlock x:Name="PromptCount" Style="{StaticResource Text.Bubble}" Margin="3,0,0,0" />
+      </StackPanel>
+    </Border>
+    <Canvas x:Name="PetCanvas"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Bottom"
+            Margin="0,0,0,4"
+            MouseLeftButtonDown="PetCanvas_OnMouseLeftButtonDown"
+            MouseRightButtonDown="PetCanvas_OnMouseRightButtonDown"
+            Cursor="Hand" />
+  </Grid>
+</Window>

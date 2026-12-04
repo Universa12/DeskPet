@@ -1,0 +1,267 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "pixelScale": 2,
+  "fps": 11,
+  "clips": {
+    "idle": {
+      "folder": "idle",
+      "loop": true
+    },
+    "eating": {
+      "folder": "eating",
+      "loop": false
+    },
+    "eating.two": {
+      "folder": "eating-two",
+      "loop": false
+    },
+    "drinking": {
+      "folder": "drinking",
+      "loop": false,
+      "stride": 2
+    },
+    "stroke": {
+      "folder": "stroke",
+      "loop": false
+    },
+    "happy": {
+      "folder": "happy",
+      "loop": true,
+      "stride": 2
+    },
+    "sleep": {
+      "folder": "sleep",
+      "loop": true,
+      "stride": 3
+    },
+    "start.repose": {
+      "folder": "start-repose",
+      "loop": false,
+      "stride": 3
+    },
+    "repose": {
+      "folder": "repose",
+      "loop": true,
+      "stride": 3
+    },
+    "wake.up": {
+      "folder": "wake-up",
+      "loop": false,
+      "stride": 3
+    },
+    "want.drink": {
+      "folder": "want-drink",
+      "loop": true
+    },
+    "idle.two": {
+      "folder": "idle-2",
+      "loop": false
+    },
+    "bored": {
+      "folder": "bored",
+      "loop": true,
+      "stride": 3
+    },
+    "asking": {
+      "folder": "asking",
+      "loop": true,
+      "stride": 2
+    },
+    "missed_you": {
+      "folder": "missed-you",
+      "loop": false,
+      "stride": 3
+    },
+    "phase.morning": {
+      "folder": "phase-morning",
+      "loop": false,
+      "stride": 2
+    },
+    "phase.evening": {
+      "folder": "phase-evening",
+      "loop": false,
+      "stride": 2
+    },
+    "phase.night": {
+      "folder": "phase-night",
+      "loop": true,
+      "stride": 3
+    },
+    "style.click_chaos": {
+      "folder": "style-click-chaos",
+      "loop": false,
+      "stride": 2
+    },
+    "secret.hungry": {
+      "folder": "secret-hungry",
+      "loop": false,
+      "stride": 3
+    },
+    "secret.strange": {
+      "folder": "secret-strange",
+      "loop": false,
+      "stride": 3
+    },
+    "secret.joke": {
+      "folder": "secret-joke",
+      "loop": false,
+      "stride": 2
+    },
+    "secret.ritual": {
+      "folder": "secret-ritual",
+      "loop": false,
+      "stride": 3
+    },
+    "secret.night": {
+      "folder": "secret-night",
+      "loop": false,
+      "stride": 3
+    },
+    "walk": {
+      "folder": "walk",
+      "loop": true,
+      "stride": 2
+    },
+    "play.toy": {
+      "folder": "play-toy",
+      "loop": false,
+      "stride": 2
+    }
+  },
+  "behaviors": {
+    "idle": {
+      "clip": "idle",
+      "priority": 0
+    },
+    "bored": {
+      "clip": "bored",
+      "priority": 10
+    },
+    "repose": {
+      "clip": "repose",
+      "stride": 3,
+      "priority": 25
+    },
+    "sleep": {
+      "clip": "sleep",
+      "stride": 3,
+      "priority": 100
+    },
+    "asking": {
+      "clip": "asking",
+      "priority": 50
+    },
+    "want.drink": {
+      "clip": "want.drink",
+      "priority": 50
+    },
+    "idle.two": {
+      "clip": "idle.two",
+      "durationSec": 3.4,
+      "priority": 15
+    },
+    "happy": {
+      "clip": "happy",
+      "durationSec": 4,
+      "priority": 60,
+      "overlay": "hearts"
+    },
+    "eating": {
+      "clip": "eating",
+      "durationSec": 2.5,
+      "priority": 80
+    },
+    "eating.two": {
+      "clip": "eating.two",
+      "durationSec": 2.5,
+      "priority": 80
+    },
+    "drinking": {
+      "clip": "drinking",
+      "stride": 2,
+      "priority": 80
+    },
+    "stroke": {
+      "clip": "stroke",
+      "durationSec": 2.5,
+      "priority": 60
+    },
+    "start.repose": {
+      "clip": "start.repose",
+      "stride": 3,
+      "priority": 55
+    },
+    "wake.up": {
+      "clip": "wake.up",
+      "stride": 3,
+      "priority": 65
+    },
+    "missed_you": {
+      "clip": "missed_you",
+      "durationSec": 6,
+      "priority": 65,
+      "overlay": "hearts"
+    },
+    "phase.morning": {
+      "clip": "phase.morning",
+      "durationSec": 3,
+      "priority": 35,
+      "overlay": "hearts"
+    },
+    "phase.evening": {
+      "clip": "phase.evening",
+      "durationSec": 3,
+      "priority": 35,
+      "overlay": "hearts"
+    },
+    "phase.night": {
+      "clip": "phase.night",
+      "durationSec": 3,
+      "priority": 35
+    },
+    "style.click_chaos": {
+      "clip": "style.click_chaos",
+      "durationSec": 2.5,
+      "priority": 30,
+      "overlay": "hearts"
+    },
+    "secret.hungry": {
+      "clip": "secret.hungry",
+      "durationSec": 4,
+      "priority": 70,
+      "overlay": "hearts"
+    },
+    "secret.strange": {
+      "clip": "secret.strange",
+      "durationSec": 5,
+      "priority": 70
+    },
+    "secret.joke": {
+      "clip": "secret.joke",
+      "durationSec": 3,
+      "priority": 70
+    },
+    "secret.ritual": {
+      "clip": "secret.ritual",
+      "durationSec": 5,
+      "priority": 70,
+      "overlay": "hearts"
+    },
+    "secret.night": {
+      "clip": "secret.night",
+      "durationSec": 4,
+      "priority": 70
+    },
+    "walk": {
+      "clip": "walk",
+      "durationSec": 3,
+      "priority": 55
+    },
+    "play.toy": {
+      "clip": "play.toy",
+      "durationSec": 3,
+      "priority": 55
+    }
+  }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "lore.first-word",
+    "title": "First Word",
+    "body": "It heard something in the keys — not the letters, but the shape of wanting."
+  },
+  {
+    "id": "lore.night-watch",
+    "title": "Night Watch",
+    "body": "When the screen is the only light, it sits closer to the edge of the desk."
+  },
+  {
+    "id": "lore.after-sleep",
+    "title": "After Sleep",
+    "body": "Waking with the PC, it remembers how long the dark lasted — and greets you anyway."
+  },
+  {
+    "id": "lore.ritual-path",
+    "title": "Ritual Path",
+    "body": "Three times the same trail. Patterns are how secrets learn to trust."
+  },
+  {
+    "id": "lore.joke-book",
+    "title": "Joke Book",
+    "body": "Some words are dangerous on servers. Here they only make a pixel dog snort."
+  }
+]

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DeskPet.App/DeskPet.App.csproj" />
+    <Project Path="src/DeskPet.Content/DeskPet.Content.csproj" />
+    <Project Path="src/DeskPet.Core/DeskPet.Core.csproj" />
+    <Project Path="src/DeskPet.Infrastructure/DeskPet.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DeskPet.Core.Tests/DeskPet.Core.Tests.csproj" />
+  </Folder>
+</Solution>

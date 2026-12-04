@@ -1,0 +1,46 @@
+[
+  {
+    "id": "recipe.bowl.upgrade",
+    "displayName": "Upgrade bowl",
+    "description": "Wood bowl + coins → ceramic.",
+    "requiresBlueprintId": "bp.bowl.upgrade",
+    "resourceCosts": { "coins": 80 },
+    "consumeOwnedIds": ["item.bowl.wood"],
+    "resultOwnedId": "item.bowl.ceramic",
+    "resultCosmeticId": null,
+    "resultBlueprintId": null
+  },
+  {
+    "id": "recipe.toy.fancy",
+    "displayName": "Fancy toy set",
+    "description": "Ball + mouse → special scarf.",
+    "requiresBlueprintId": "bp.toy.fancy",
+    "resourceCosts": { "coins": 50, "care": 3 },
+    "consumeOwnedIds": ["item.toy.ball", "item.toy.mouse"],
+    "resultOwnedId": null,
+    "resultCosmeticId": "cosmetic.scarf.craft",
+    "resultBlueprintId": null
+  },
+  {
+    "id": "recipe.dream.catcher",
+    "displayName": "Dream catcher",
+    "description": "Weave dreams into a ribbon.",
+    "requiresBlueprintId": "bp.dream.catcher",
+    "resourceCosts": { "dreams": 3, "care": 5 },
+    "consumeOwnedIds": [],
+    "resultOwnedId": null,
+    "resultCosmeticId": "cosmetic.ribbon.dream",
+    "resultBlueprintId": null
+  },
+  {
+    "id": "recipe.pillow.nest",
+    "displayName": "Pillow nest",
+    "description": "No blueprint — soft comfort.",
+    "requiresBlueprintId": null,
+    "resourceCosts": { "coins": 40, "dreams": 2, "care": 2 },
+    "consumeOwnedIds": [],
+    "resultOwnedId": "item.pillow.soft",
+    "resultCosmeticId": null,
+    "resultBlueprintId": null
+  }
+]

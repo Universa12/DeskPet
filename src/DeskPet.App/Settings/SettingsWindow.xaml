@@ -1,0 +1,145 @@
+<Window x:Class="DeskPet.App.Settings.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="DeskPet — Settings"
+        Width="440" Height="620"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource Brush.Bg}"
+        ShowInTaskbar="True"
+        ResizeMode="NoResize">
+  <DockPanel Margin="14">
+    <TextBlock DockPanel.Dock="Top"
+               Text="Settings"
+               Style="{StaticResource Text.Title}" />
+
+    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,14,0,0">
+      <Button x:Name="SaveButton"
+              Content="Save"
+              Style="{StaticResource Button.Primary}"
+              Click="OnSaveClick"
+              Margin="0,0,8,0" />
+      <Button Content="Close"
+              Style="{StaticResource Button.Secondary}"
+              Click="OnCloseClick" />
+    </StackPanel>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+      <StackPanel>
+        <Border Style="{StaticResource Border.Section}">
+          <StackPanel>
+            <TextBlock Text="Pet" Style="{StaticResource Text.Section}" />
+            <TextBlock Text="Display name" Style="{StaticResource Text.Label}" />
+            <TextBox x:Name="DisplayNameBox" MaxLength="24" />
+            <TextBlock Text="Coat" Style="{StaticResource Text.Label}" Margin="0,10,0,4" />
+            <ComboBox x:Name="CoatBox" />
+            <TextBlock Text="Changing coat keeps your name, collection and progress."
+                       Style="{StaticResource Text.Muted}" Margin="0,5,0,0" />
+          </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Border.Section}">
+          <StackPanel>
+            <TextBlock Text="Comfort" Style="{StaticResource Text.Section}" />
+            <CheckBox x:Name="SoundEnabledBox" Content="Sound enabled" />
+            <TextBlock Text="Sound volume (%)" Style="{StaticResource Text.Label}" />
+            <Slider x:Name="SoundVolumeSlider" Minimum="0" Maximum="100" TickFrequency="5"
+                    IsSnapToTickEnabled="True" AutoToolTipPlacement="TopLeft" Margin="0,0,0,9"
+                    AutomationProperties.Name="Sound volume" />
+            <CheckBox x:Name="AutoDndBox" Content="Quiet automatically in fullscreen" />
+            <CheckBox x:Name="HotkeyBox" Content="Enable show/hide hotkey" />
+            <TextBox x:Name="HotkeyChordBox" MaxLength="25" AutomationProperties.Name="Show/hide shortcut" />
+            <TextBlock x:Name="HotkeyStatus" Text="The saved shortcut is unavailable in Windows."
+                       Visibility="Collapsed" Style="{StaticResource Text.Body}" TextWrapping="Wrap" />
+            <TextBlock Text="Example: Ctrl+Alt+K. Use Control or Alt with a letter, digit, or F1–F11."
+                       Style="{StaticResource Text.Muted}" Margin="0,5,0,0" />
+          </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Border.Section}">
+          <StackPanel>
+            <TextBlock Text="Appearance and motion" Style="{StaticResource Text.Section}" />
+            <CheckBox x:Name="ReduceMotionBox" Content="Reduce motion (hold a pose)" />
+            <CheckBox x:Name="ShowReactionGlyphsBox" Content="Show reaction symbols" />
+            <CheckBox x:Name="ShowAccessoriesBox" Content="Show worn accessories" />
+            <TextBlock Text="Pet size (%)" Style="{StaticResource Text.Label}" />
+            <Slider x:Name="PetScaleSlider" TickFrequency="25"
+                    IsSnapToTickEnabled="True" AutoToolTipPlacement="TopLeft" Margin="0,0,0,8"
+                    AutomationProperties.Name="Pet size" />
+            <TextBlock Text="Night tint (%)" Style="{StaticResource Text.Label}" />
+            <Slider x:Name="NightTintSlider" Minimum="0" Maximum="100" TickFrequency="5"
+                    IsSnapToTickEnabled="True" AutoToolTipPlacement="TopLeft"
+                    AutomationProperties.Name="Night tint" />
+          </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Border.Section}">
+          <StackPanel>
+            <TextBlock Text="Quiet hours" Style="{StaticResource Text.Section}" />
+            <CheckBox x:Name="QuietHoursBox"
+                      Content="Enable scheduled quiet (local time)"
+                      Margin="0,0,0,8" />
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,6">
+              <TextBlock Text="From"
+                         Style="{StaticResource Text.Body}"
+                         VerticalAlignment="Center"
+                         Margin="0,0,8,0" />
+              <ComboBox x:Name="QuietStartBox" Width="72" />
+              <TextBlock Text="to"
+                         Style="{StaticResource Text.Body}"
+                         VerticalAlignment="Center"
+                         Margin="12,0,8,0" />
+              <ComboBox x:Name="QuietEndBox" Width="72" />
+            </StackPanel>
+            <TextBlock Text="Overnight OK (e.g. 22 → 8). Same hour = all day. Does not flip tray DND."
+                       Style="{StaticResource Text.Muted}"
+                       Margin="0,0,0,10" />
+            <TextBlock Text="Quiet opacity" Style="{StaticResource Text.Label}" />
+            <StackPanel Orientation="Horizontal">
+              <Slider x:Name="QuietOpacitySlider"
+                      Width="220"
+                      Minimum="0.2"
+                      Maximum="1.0"
+                      TickFrequency="0.05"
+                      IsSnapToTickEnabled="True"
+                      VerticalAlignment="Center"
+                      ValueChanged="OnQuietOpacityChanged" />
+              <TextBlock x:Name="QuietOpacityLabel"
+                         Style="{StaticResource Text.Body}"
+                         VerticalAlignment="Center"
+                         Margin="10,0,0,0"
+                         Text="55%" />
+            </StackPanel>
+          </StackPanel>
+        </Border>
+
+        <Border Style="{StaticResource Border.Section}">
+          <StackPanel>
+            <TextBlock Text="Startup" Style="{StaticResource Text.Section}" />
+            <CheckBox x:Name="AutostartBox"
+                      Content="Start with Windows"
+                      Margin="0" />
+          </StackPanel>
+        </Border>
+
+        <StackPanel>
+          <TextBlock Text="Privacy" Style="{StaticResource Text.Section}" />
+          <CheckBox x:Name="AccumulateInDndBox" Content="Count activity while Do not disturb" />
+          <CheckBox x:Name="SecretsEnabledBox"
+                    Content="Enable secret matching"
+                    Margin="0,0,0,8" />
+          <CheckBox x:Name="ShowDiscoveryToastsBox" Content="Show discovery notifications" />
+          <CheckBox x:Name="ShowSecretHintsBox" Content="Show spoiler-free hints in Album" />
+          <TextBlock Text="When off, words/rituals never unlock (stats and coins still count). Quiet/DND also pause matching."
+                     Style="{StaticResource Text.Muted}"
+                     Margin="0,0,0,8" />
+          <TextBlock Text="Hooks count clicks/keys for needs and secrets. A short RAM-only ring of physical key codes is used for secret matching — never written to disk or logs."
+                     Style="{StaticResource Text.Caption}"
+                     Foreground="{StaticResource Brush.Body}"
+                     Margin="0,0,0,6" />
+          <TextBlock Text="See docs/PRIVACY.md for the full policy."
+                     Style="{StaticResource Text.Caption}" />
+        </StackPanel>
+      </StackPanel>
+    </ScrollViewer>
+  </DockPanel>
+</Window>

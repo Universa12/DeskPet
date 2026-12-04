@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cosmetic.collar.red",
+    "displayName": "Red collar",
+    "minTrust": 0.25
+  },
+  {
+    "id": "cosmetic.bow.blue",
+    "displayName": "Blue bow",
+    "minTrust": 0.4
+  },
+  {
+    "id": "cosmetic.hat.tiny",
+    "displayName": "Tiny hat",
+    "minTrust": 0.55
+  },
+  {
+    "id": "cosmetic.scarf.night",
+    "displayName": "Night scarf",
+    "minTrust": 0.7
+  },
+  {
+    "id": "cosmetic.bandana.sun",
+    "displayName": "Sun bandana",
+    "minTrust": 0.35
+  },
+  {
+    "id": "cosmetic.glasses.round",
+    "displayName": "Round glasses",
+    "minTrust": 0.5
+  },
+  {
+    "id": "cosmetic.bell.gold",
+    "displayName": "Gold bell",
+    "minTrust": 0.65
+  },
+  {
+    "id": "cosmetic.hoodie.soft",
+    "displayName": "Soft hoodie",
+    "minTrust": 0.8
+  },
+  {
+    "id": "cosmetic.flower.ear",
+    "displayName": "Ear flower",
+    "minTrust": 0.45
+  },
+  {
+    "id": "cosmetic.badge.star",
+    "displayName": "Star badge",
+    "minTrust": 0.9
+  },
+  {
+    "id": "cosmetic.cap.pixel",
+    "displayName": "Pixel cap"
+  },
+  {
+    "id": "cosmetic.ribbon.dream",
+    "displayName": "Dream ribbon"
+  },
+  {
+    "id": "cosmetic.leaf.crown",
+    "displayName": "Leaf crown"
+  },
+  {
+    "id": "cosmetic.scarf.craft",
+    "displayName": "Crafted scarf"
+  }
+]
